@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Pastry Corner - Artisan pastries and baked goods made fresh daily">
+    <title>The Pastry Corner - Fresh Artisan Pastries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="#home" class="logo">The Pastry Corner</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">The Pastry Corner</h1>
+                <p class="hero-tagline">Handcrafted pastries made with love, fresh every day</p>
+                <a href="#menu" class="cta-button">Explore Our Menu</a>
+            </div>
+        </section>
+
+        <section id="menu" class="menu">
+            <div class="container">
+                <h2 class="section-title">Our Specialties</h2>
+                <p class="section-subtitle">Freshly baked delights to satisfy your sweet cravings</p>
+                
+                <div class="menu-grid">
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&h=600&fit=crop" 
+                                 alt="Fresh butter croissants" 
+                                 class="product-image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Butter Croissants</h3>
+                            <p class="product-description">Flaky, buttery layers of perfection, baked fresh every morning</p>
+                            <p class="product-price">₹80</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&h=600&fit=crop" 
+                                 alt="Rich chocolate cake slice" 
+                                 class="product-image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Chocolate Cake Slice</h3>
+                            <p class="product-description">Decadent layers of moist chocolate cake with rich ganache</p>
+                            <p class="product-price">₹120</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=800&h=600&fit=crop" 
+                                 alt="Colorful French macarons" 
+                                 class="product-image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">French Macarons</h3>
+                            <p class="product-description">Delicate almond meringue cookies in assorted flavors</p>
+                            <p class="product-price">₹150 <span class="price-unit">per box</span></p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&h=600&fit=crop" 
+                                 alt="Danish pastries with fruit" 
+                                 class="product-image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Danish Pastries</h3>
+                            <p class="product-description">Sweet, flaky pastries topped with seasonal fruits</p>
+                            <p class="product-price">₹100</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=800&h=600&fit=crop" 
+                                 alt="Fresh fruit tart" 
+                                 class="product-image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Fruit Tart</h3>
+                            <p class="product-description">Crispy tart shell filled with custard and fresh fruits</p>
+                            <p class="product-price">₹140</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1612201142855-a0cf5d692d84?w=800&h=600&fit=crop" 
+                                 alt="Chocolate eclairs" 
+                                 class="product-image"
+                                 loading="lazy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Chocolate Éclairs</h3>
+                            <p class="product-description">Light choux pastry filled with cream and topped with chocolate</p>
+                            <p class="product-price">₹90</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="about-overlay"></div>
+            <div class="container">
+                <div class="about-content">
+                    <h2 class="section-title">About Us</h2>
+                    <p class="about-text">
+                        Welcome to The Pastry Corner, where passion meets perfection in every bite. 
+                        Since our beginning, we've been dedicated to crafting the finest artisan pastries 
+                        using traditional techniques and the highest quality ingredients.
+                    </p>
+                    <p class="about-text">
+                        Our master bakers start work before dawn each day, ensuring that every croissant, 
+                        tart, and cake that leaves our kitchen is as fresh and delicious as possible. 
+                        We believe in the art of pastry-making, where patience, precision, and 
+                        a love for the craft create unforgettable flavors.
+                    </p>
+                    <p class="about-text">
+                        Visit us and experience the warmth of our corner, where every pastry tells a story 
+                        of dedication and every customer becomes part of our family.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+                
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <h3 class="info-title">Visit Us</h3>
+                            <p>123 Baker Street<br>Mumbai, Maharashtra 400001<br>India</p>
+                        </div>
+                        <div class="info-item">
+                            <h3 class="info-title">Call Us</h3>
+                            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                        </div>
+                        <div class="info-item">
+                            <h3 class="info-title">Email Us</h3>
+                            <p><a href="mailto:hello@pastrycorner.in">hello@pastrycorner.in</a></p>
+                        </div>
+                        <div class="info-item">
+                            <h3 class="info-title">Hours</h3>
+                            <p>Monday - Saturday: 7:00 AM - 8:00 PM<br>Sunday: 8:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="map-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3773.0442094394493!2d72.8258414!3d18.9387711!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7d1c73a0d5cad%3A0xc70a25a7209c733c!2sGateway%20of%20India%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1234567890"
+                        width="100%" 
+                        height="400" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="The Pastry Corner Location">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 The Pastry Corner. All rights reserved.</p>
+            <p class="footer-tagline">Baked with love, served with care</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
